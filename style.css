@@ -45,3 +45,13 @@ button {
 button:hover {
   background-color: #0056b3;
 }
+
+/* Тёмная тема (переключается скриптом) */
+body.dark {
+  background-color: #222;
+  color: #eee;
+}
+
+body.dark section {
+  background-color: #333;
+}
